@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <title>  string in javascript </title>
+    </head>
+    <body>
+        <h1 id="result"></h1>
+        <h1 id="result2"></h1>
+        <h1 id="result3"></h1>
+        <script>
+            var text = "i like to watch series"
+            var position = text.search("series")
+            document.getElementById("result").innerHTML = position
+
+            var replace = text.replace("like","hate")
+            document.getElementById("result2").innerHTML = replace
+            var x = 34
+            var y = 43
+
+            var newX = String(x)
+            var newY = String(y)
+
+            document.getElementById("result3").innerHTML= typeof(newX)
+
+        </script>
+    </body>
+</html>
